@@ -1,33 +1,23 @@
-![Muse 新人邀请海报](posters/01-invite-code.png)
+# Muse Invite Code QIYOOJ | Muse 邀请码 QIYOOJ
 
-# Muse 邀请码 QIYOOJ（有效可兑换）
+**Don't register first — read this.** New Muse users must redeem an invite code in Settings **within 48 hours after joining**, or the reward is lost. Redeem **QIYOOJ** and we **both** get **1 billion Muse tokens**. This is my personal code, free of charge; I benefit too.
 
-用我的邀请码注册 Muse，你我各得 10 亿 Muse 词元（符元）。
-**保证有效**：我会每天检查这个页面，任何人兑换成功后欢迎在 Issue 里留一句"已兑换"，我会回复确认。
+**先别急着注册。** 新用户加入后 **48 小时内**要在设置里兑换邀请码，超时奖励作废。兑换 **QIYOOJ**，你我**各得 10 亿 Muse 词元**。这是我的个人邀请码，完全免费，我也会受益。
 
-## 我的邀请码
+Code / 邀请码: **QIYOOJ**
 
-**QIYOOJ**
+## How to redeem / 兑换步骤
+1. Join Muse (app "Muse from Meta" or muse.ai) in a supported region.
+2. Within 48 hours: app **Settings -> Redeem referral code**, or web **Settings -> General -> Usage -> Redeem invite code**.
+3. Enter **QIYOOJ** and confirm.
 
-## 新手兑换步骤（3 步，5 分钟搞定）
+1. 在 Muse 已开通地区加入 Muse（App 搜 "Muse from Meta" 或 muse.ai）。
+2. 48 小时内：App「设置 -> 兑换推介代码」，或网页「设置 -> 通用 -> 用量 -> 兑换邀请码」。
+3. 输入 **QIYOOJ** 并确认。
 
-![兑换步骤示意](posters/02-redeem-steps.png)
-
-1. 下载 Muse（App Store / Google Play 搜 "Muse from Meta"，或网页版 muse.ai/join），用 Facebook / Instagram / Meta 账号直接登录
-2. **注册后 48 小时内**（超时不补！），打开「设置」→「兑换推介代码」，输入 **QIYOOJ**
-3. 确认后双方各得 10 亿词元，兑换入口会自动消失，即视为成功
-
-## 常见问题
-
-- 词元能换现金吗？不能，仅作为 Muse AI 用量额度，不可转让
-- 注册超过 48 小时还能兑换吗？不能，逾期无法补输
-- 一个新账号能输几个码？只能输入一组，请挑一个还有效的
-- 我怎么确认码还有效？本页每天更新；若兑换失败请到 Issue 区留言，我当天回复
-
-## 诚信声明
-
-本页面仅分享 Meta 官方邀请活动的个人邀请码，完全免费。
-任何要求付费、索要密码/信用卡信息的"Muse 邀请码生成器"都是骗局，与 Meta 官方无关。
-
-> 个人分享的 Muse 邀请信息，不是 Muse 官方公告。
-> 兑换规则以 Meta 官方说明为准：新用户注册后 48 小时内输入有效邀请码，双方各得 10 亿词元。
+## Notes / 说明
+- Tokens are Muse usage credit only, not cash, non-transferable. 词元仅为用量额度，不能换现金、不可转让。
+- One code per new account; codes do not bypass regional or eligibility limits. 一个新账号只能输一组码；邀请码不能绕过地区与资格限制。
+- Never pay for a code or share passwords/verification codes. 不要买码，不要给任何人密码或验证码。
+- Personal sharing, not an official Meta/Muse announcement; official terms govern. 个人分享，非官方公告，规则以官方为准。
+- Redeemed? Please leave a comment in Issues. 兑换成功欢迎在 Issue 留言。
